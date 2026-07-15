@@ -1,0 +1,46 @@
+# CMake and compiled output
+/build/
+/build-release/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.o
+*.obj
+
+# Generated protocol sources
+/proto/generated/
+
+# Test and coverage output
+Testing/
+coverage/
+*.gcda
+*.gcno
+*.profraw
+
+# Runtime state
+*.log
+*.pid
+logs/
+pids/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+/.agents/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
